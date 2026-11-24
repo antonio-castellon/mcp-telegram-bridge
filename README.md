@@ -10,6 +10,7 @@
 # mcp-telegram-bridge
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/antonio-castellon/mcp-telegram-bridge)
+[![antonio-castellon/mcp-telegram-bridge MCP server](https://glama.ai/mcp/servers/antonio-castellon/mcp-telegram-bridge/badges/score.svg)](https://glama.ai/mcp/servers/antonio-castellon/mcp-telegram-bridge)
 
 **Stdio MCP bridge to the Telegram Bot API, with fail-closed chat admission and outbound scrubbing.**
 
